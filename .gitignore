@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+./scRNA_pipeline/demo-data/
+./scRNAseq_pipeline-main/

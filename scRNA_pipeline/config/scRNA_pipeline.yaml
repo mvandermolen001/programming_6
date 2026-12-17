@@ -1,0 +1,5 @@
+output_directory: "/results/"
+input_directory: "/demo-data/"
+
+sample:
+  "file_one"
